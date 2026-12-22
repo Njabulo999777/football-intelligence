@@ -1,0 +1,16 @@
+# secrets
+.env
+.streamlit/secrets.toml
+
+# generated locally - rebuilt by `python analyse.py --update` / `--backtest`
+data/
+models/
+
+# your personal reports, prediction log and bet ledger (remove this line to version them)
+reports/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/

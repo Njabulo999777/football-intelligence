@@ -1,0 +1,6 @@
+{
+  "name": "Football Match Intelligence",
+  "description": "Pre-match football analysis for Premier League, Championship, La Liga, and Champions League using Dixon-Coles, Elo/form modeling, Bivariate Poisson, Shin de-vigging, walk-forward backtesting, and CLV tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
